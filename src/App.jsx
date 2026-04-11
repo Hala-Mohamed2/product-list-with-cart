@@ -42,7 +42,7 @@ function App() {
   }
 
   return (
-    <div className="container mx-auto py-13 flex md:items-start flex-col md:flex-row gap-6 ">
+    <div className="container mx-auto py-13 flex md:items-start flex-col md:flex-col lg:flex-row gap-6 ">
       <ProductList onAddToCart={addToCart} cartItems={cartItems} onCrease={onCrease} onDecrease={onDecrease}/>
       <Cart setCartItems={setCartItems} cartItems={cartItems} confirmOrder={confirmOrder}/>
       {modelOpen&& (<OrderModel cartItems={cartItems} resetOrder={resetOrder}/>)}
